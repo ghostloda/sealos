@@ -59,8 +59,7 @@ ifeq ($(origin PLATFORM), undefined)
 endif
 
 # Linux command settings
-STAGING_DIR := $(ROOT_DIR)/staging/src/github.com/labring
-CODE_DIRS := $(ROOT_DIR)/pkg $(ROOT_DIR)/cmd $(STAGING_DIR)/image-cri-shim $(STAGING_DIR)/lvscare
+CODE_DIRS := $(ROOT_DIR)/pkg $(ROOT_DIR)/cmd
 FIND := find $(CODE_DIRS)
 
 # verbose settings

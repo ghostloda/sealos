@@ -184,6 +184,10 @@ github.com/fsouza/go-dockerclient v1.9.7 h1:FlIrT71E62zwKgRvCvWGdxRD+a/pIy+miY/n
 github.com/fsouza/go-dockerclient v1.9.7/go.mod h1:vx9C32kE2D15yDSOMCDaAEIARZpDQDFBHeqL3MgQy/U=
 github.com/ghodss/yaml v1.0.0 h1:wQHKEahhL6wmXdzwWG11gIVCkOv05bNOh+Rxn0yngAk=
 github.com/ghodss/yaml v1.0.0/go.mod h1:4dBDuWmgqj2HViK6kFavaiC9ZROes6MMH2rRYeMEF04=
+github.com/ghostloda/image-cri-shim v0.0.0-20260727064605-660692b13da1 h1:EFTOVc5Lvqrjv3jnskeLjyrdU/XkDoq89Z/K7HZYefQ=
+github.com/ghostloda/image-cri-shim v0.0.0-20260727064605-660692b13da1/go.mod h1:ZwWeDcQwus2b93jan+KoLOFxWeOD0CW/RYFd3JPuRRQ=
+github.com/ghostloda/lvscare v0.0.0-20260727064603-c15d2ed8cb6b h1:k4LjSp8k8SESUsf+G7CPfsYLCvSPWtdOAIc2QgghaE4=
+github.com/ghostloda/lvscare v0.0.0-20260727064603-c15d2ed8cb6b/go.mod h1:8bmAHBYtDYCYoMp+/P/OxLIWBmiriuRsIte2O881qxA=
 github.com/go-errors/errors v1.4.2 h1:J6MZopCL4uSllY1OfXM374weqZFFItUbrImctkmUxIA=
 github.com/go-errors/errors v1.4.2/go.mod h1:sIVyrIiJhuEF+Pj9Ebtd6P/rEYROXFi3BopGUQ5a5Og=
 github.com/go-kit/kit v0.8.0/go.mod h1:xBxKIO96dXMWWy0MnWVtmwkA9/13aqxPnvrjFYMA2as=

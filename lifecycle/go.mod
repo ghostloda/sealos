@@ -305,7 +305,8 @@ replace (
 )
 
 replace (
-	github.com/labring/image-cri-shim => ./staging/src/github.com/labring/image-cri-shim
-	github.com/labring/lvscare => ./staging/src/github.com/labring/lvscare
+	// forks of labring/lvscare and labring/image-cri-shim, maintained at github.com/ghostloda
+	github.com/labring/image-cri-shim => github.com/ghostloda/image-cri-shim v0.0.0-20260727064605-660692b13da1
+	github.com/labring/lvscare => github.com/ghostloda/lvscare v0.0.0-20260727064603-c15d2ed8cb6b
 	github.com/labring/sealos => ./
 )

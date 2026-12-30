@@ -7,14 +7,12 @@ on:
     paths:
       - ".github/workflows/e2e_test_image_cri_shim.yml"
       - "lifecycle/cmd/**"
-      - "lifecycle/staging/src/github.com/image-cri-shim/**"
       - "lifecycle/test/**"
   pull_request:
     branches: ["*"]
     paths:
       - ".github/workflows/e2e_test_image_cri_shim.yml"
       - "lifecycle/cmd/**"
-      - "lifecycle/staging/src/github.com/image-cri-shim/**"
       - "lifecycle/test/**"
 
 # Avoid using ${{ github.workflow }} - when called via workflow_call, it inherits the caller's name causing conflicts

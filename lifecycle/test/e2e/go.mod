@@ -5,7 +5,7 @@ go 1.23
 toolchain go1.23.1
 
 replace (
-	github.com/labring/image-cri-shim => ../../staging/src/github.com/labring/image-cri-shim
+	github.com/labring/image-cri-shim => github.com/ghostloda/image-cri-shim v0.0.0-20260727064605-660692b13da1
 	github.com/labring/sealos => ../../
 )
 

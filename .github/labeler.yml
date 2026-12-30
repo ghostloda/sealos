@@ -16,12 +16,6 @@ area/test:
 area/buildah:
 - any: [ 'lifecycle/pkg/buildah/**/*' ]
 
-area/imageCRIShim:
-- any: [ 'lifecycle/staging/src/github.com/labring/image-cri-shim/**/*' ]
-
-area/lvscare:
-- any: [ 'lifecycle/staging/src/github.com/labring/lvscare/**/*' ]
-
 area/bootstrap:
 - any: [ 'lifecycle/pkg/bootstrap/**/*' ]
 
@@ -70,7 +64,6 @@ area/cloud:
 
 area/lifecycle-management:
 - any: [ 'lifecycle/pkg/**/*' ]
-- any: [ 'lifecycle/staging/**/*' ]
 
 area/frontend:
 - any: [ 'frontend/**/*' ]
